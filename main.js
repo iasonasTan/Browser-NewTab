@@ -16,6 +16,8 @@ window.addEventListener("load", () => {
         "github.com/issues/assigned?q=state%3Aopen%20archived%3Afalse%20user%3AiasonasTan%20is%3Aissue",
         "music.youtube.com/",
         "chatgpt.com",
+	"gitlab.com/dashboard/projects/personal",
+	"www.infinityfree.com/",
     ];
 
     // Indexes of appsUrl marking the favourite utils
